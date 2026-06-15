@@ -1,0 +1,68 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Général */
+*{
+    margin: 0;
+    color: black;
+    font-family: 'Raleway', sans-serif;
+}
+
+h1{
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 25px;
+    text-align: center;
+}
+
+a, button{
+    text-decoration: none;
+    background-color: #0065fc;
+    color: white;
+    border-radius: 20px;
+    width: fit-content;
+    margin: auto;
+    padding: 7px 12px;
+    margin-top: 10px;
+    border-style: none;
+    transition: all 0.3s ease-in-out ;
+    font-size: 16px;
+
+    &:hover{
+        transform: scale(1.02);
+        transition: all 0.3s ease-in-out ;
+    }
+}
+
+/* Body */
+body{
+    background-color: #f2f2f2;
+    max-width: 1440px;
+    margin: auto;
+
+    .autres-div{
+        text-align: center;
+        display: grid;
+        gap: 40px;
+        margin: 50px auto;
+    }
+
+    #form-connexion{
+        background-color: white;
+        border-radius: 20px;
+        padding: 20px;
+        max-width: 300px;
+        margin: 50px auto;
+
+        form{
+            display: grid;
+            justify-items: flex-start;
+            gap: 8px;
+            margin: 15px 30px;
+
+            input{
+                width: 100%;
+            }
+        }
+    }   
+}
